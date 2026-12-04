@@ -1,0 +1,20 @@
+{
+  "name": "bgmi-tourney-management-bot",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.24.0",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "start": "node --env-file=.env src/main.js",
+    "register": "node --env-file=.env src/register.js",
+    "invite": "node --env-file=.env src/invite-cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "discord.js": "14.28.1",
+    "image-size": "2.1.0",
+    "tesseract.js": "7.0.0"
+  }
+}
